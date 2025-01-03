@@ -40,12 +40,12 @@
 3. Seleccionar Servidor Web (IIS), clic en siguiente.
 4. Seleccionar Web Deploy, clic en siguiente.
 5. Establecer la siguiente configuración.
-  5.1. Servidor: Por ejemplo: **192.168.0.110**
-  5.2. Nombre del sitio: Por ejemplo: **Default Web Site\Service.API**
-  5.3. Dirección URL Destino: Por ejemplo: **http://192.168.0.110/Service.API**
-  5.4. Nombre de usuario: Por ejemplo: **ServerName\gustavo.arriola**
-  5.5 Contraseña: Por ejemplo: ******** (Clic en guardar contraseña si es necesario)
-  5.6 Validar la conexión.
+  * 5.1. Servidor: Por ejemplo: **192.168.0.110**
+  * 5.2. Nombre del sitio: Por ejemplo: **Default Web Site\Service.API**
+  * 5.3. Dirección URL Destino: Por ejemplo: **http://192.168.0.110/Service.API**
+  * 5.4. Nombre de usuario: Por ejemplo: **ServerName\gustavo.arriola**
+  * 5.5 Contraseña: Por ejemplo: ******** (Clic en guardar contraseña si es necesario)
+  * 5.6 Validar la conexión.
 6. Finalizar y cerrar el asistente.
 7. Clic en el botón **Publicar** para enviarlo a IIS en el servidor destino seleccionado.
 8. Fin.
