@@ -11,17 +11,17 @@
 3. Siguiente, Siguiente, Siguiente.
 4. En el apartado Roles de servidor, seleccionar:
 4.1. Servidor Web (IIS)
-  4.1.1. Características HTTP comunes (las necesarias).
-  4.1.2. Estado de diagnóstico: (las necesarias).
-  4.1.3. Rendimiento (las necesarias).
-  4.1.4. Seguridad (las necesarias).
-  4.1.5. Desarrollo de aplicaciones (las necesarias).
+  * 4.1.1. Características HTTP comunes (las necesarias).
+  * 4.1.2. Estado de diagnóstico: (las necesarias).
+  * 4.1.3. Rendimiento (las necesarias).
+  * 4.1.4. Seguridad (las necesarias).
+  * 4.1.5. Desarrollo de aplicaciones (las necesarias).
 4.2. Herramientas de administración
-  4.2.1. Consola de administración de IIS.
-  4.2.2. Scripts y herramientas de administración (si es necesario).
-  4.2.3. Servicio de administración **(MUY IMPORTANTE, ya que este componente instala el Servicio de administración Web)**.
+  * 4.2.1. Consola de administración de IIS.
+  * 4.2.2. Scripts y herramientas de administración (si es necesario).
+  * 4.2.3. Servicio de administración **(MUY IMPORTANTE, ya que este componente instala el Servicio de administración Web)**.
  5. Siguiente.
-  5.1 En características, seleccionar las necesarias.
+  * 5.1 En características, seleccionar las necesarias.
 6. Siguiente
 7. Confirmar.
 8. Finalizar el asistente.
@@ -30,8 +30,8 @@
 11. Descargar la versión que corresponda al sistema operativo del servidor (x86 o x64 y el idioma correspondiente).
 12. Instalar Web Deploy, asegurarse de instalar **Completo**.
 13. Ejecutar **services.msc** y asegurarse que los siguientes servicios estén iniciados (configurar para que se inicien automáticamente si es necesario).
-  13.1. **Servicio Agente de implementación web.**
-  13.2. **Servicio de administración de web.**
+  * 13.1. **Servicio Agente de implementación web.**
+  * 13.2. **Servicio de administración de web.**
 
 
 ## **En Visual Studio**
